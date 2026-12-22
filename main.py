@@ -21,6 +21,7 @@ def deliver():
         fh.write(SENTENCE + "\n")
     with open(target, encoding="utf-8") as fh:
         assert fh.read().rstrip("\n") == SENTENCE
+    assert SENTENCE.count(".") == 1, "one sentence only"
     print("winner announced late:", len(SENTENCE), "chars")
 
 
